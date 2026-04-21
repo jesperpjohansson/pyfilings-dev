@@ -4,6 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13%20%7C%203.14-blue.svg)
 [![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://github.com/jesperpjohansson/pyfilings-dev/blob/main/LICENSE)
 [![CI](https://github.com/jesperpjohansson/pyfilings-dev/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jesperpjohansson/pyfilings-dev/actions/workflows/ci.yml?branch=main)
+[![Coverage](https://coveralls.io/repos/github/jesperpjohansson/pyfilings-dev/badge.svg?branch=main)](https://coveralls.io/github/jesperpjohansson/pyfilings-dev?branch=main)
 [![Documentation](https://readthedocs.org/projects/pyfilings/badge/?version=latest)](https://pyfilings.readthedocs.io/en/latest/)
 
 Python SDK for the [filings.xbrl.org](https://filings.xbrl.org) API.
