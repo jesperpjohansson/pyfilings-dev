@@ -1,0 +1,5 @@
+# Packages required to build documentation.
+
+mkdocs
+mkdocs-material
+mkdocstrings[python]

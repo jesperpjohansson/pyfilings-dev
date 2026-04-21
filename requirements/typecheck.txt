@@ -1,0 +1,6 @@
+# Packages required to typecheck the package.
+
+mypy
+
+httpx
+pydantic

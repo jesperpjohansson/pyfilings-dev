@@ -1,0 +1,6 @@
+# Packages required to run tests with coverage.
+# This file excludes `pyfilings` because CI installs the package separately.
+
+-r test.txt
+
+pytest-cov

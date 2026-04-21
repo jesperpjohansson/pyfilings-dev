@@ -1,0 +1,8 @@
+# Packages required to run tests.
+# This file excludes `pyfilings` because CI installs the package separately.
+
+pytest
+pytest-asyncio
+
+httpx
+pydantic
